@@ -17,7 +17,7 @@ app.use(morgan('dev'));
 
 // ✅ Middleware CORS (antes de las rutas)
 app.use(cors({
-    origin: '*', // 🔓 Permite todas las solicitudes
+    origin: '*', // 🔓 Permite todas las solicitjkudes
     methods: ['GET', 'POST', 'PUT', 'DELETE'], // Métodos permitidos
     allowedHeaders: ['Content-Type', 'Authorization'] // Headers permitidos
 }));
